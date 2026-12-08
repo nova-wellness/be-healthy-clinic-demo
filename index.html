@@ -6,17 +6,41 @@
 <title>عيادة بي هيلثي | الباطنية والتغذية العلاجية - بغداد</title>
 <meta name="description" content="عيادة بي هيلثي للباطنية والتغذية العلاجية - د. هاشم حازم أحمد وأخصائية التغذية فاطمة الحازم. بغداد، الكرادة. حجز داخل العيادة أو أونلاين.">
 <meta name="theme-color" content="#12301D">
+<meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="عيادة بي هيلثي | الباطنية والتغذية العلاجية">
 <meta property="og:description" content="خطة علاجية وتغذوية مع متابعة يومية عبر التلغرام ومتابعة أسبوعية داخل العيادة. بغداد - الكرادة.">
 <meta property="og:type" content="website">
 <link rel="icon" href="5-logo.png">
 <link rel="apple-touch-icon" href="5-logo.png">
-<link rel="stylesheet" href="3-styles.css">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="بي هيلثي">
+<link rel="stylesheet" href="3-styles.css">
+<style>
+/* sample banner */
+.topstack{position:sticky;top:0;z-index:60}
+.topbar{position:static}
+.samplebar{background:#0B1D12;border-bottom:1px solid rgba(242,203,75,.38);padding:9px 0}
+.samplebar-in{display:flex;gap:10px;align-items:center;justify-content:center;text-align:center;padding-inline:14px}
+.samplebar-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#F2CB4B;box-shadow:0 0 0 4px rgba(242,203,75,.18)}
+.samplebar b{display:block;font-family:var(--ui);font-size:12.5px;font-weight:600;line-height:1.55;color:#F6D970;letter-spacing:0}
+.samplebar span{display:block;font-family:var(--ui);font-size:10.5px;line-height:1.45;color:#B9C9A9;letter-spacing:.01em}
+@media(min-width:760px){.samplebar b{font-size:13.5px}.samplebar span{font-size:11.5px}}
+section[id]{scroll-margin-top:132px}
+</style>
 </head>
 <body>
+
+<div class="topstack">
+<div class="samplebar" role="note">
+  <div class="samplebar-in">
+    <span class="samplebar-dot" aria-hidden="true"></span>
+    <div>
+      <b>نموذج تجريبي غير رسمي — مش الصفحة الرسمية للعيادة</b>
+      <span>Unofficial sample design, not the clinic's official page</span>
+    </div>
+  </div>
+</div>
 
 <header class="topbar" id="topbar">
   <div class="wrap topbar-in">
@@ -38,6 +62,7 @@
     <button class="lang" id="langBtn" aria-label="Switch language">EN</button>
   </div>
 </header>
+</div>
 
 <main id="top">
   <section class="hero">
@@ -202,12 +227,30 @@
   <section class="section" id="doctor">
     <div class="wrap doc">
       <div class="doc-photo reveal">
-        <img src="6-doctor.jpg" alt="د. هاشم حازم أحمد">
+        <svg viewBox="0 0 880 920" role="img" aria-label="صورة توضيحية بديلة لصورة الطبيب" style="width:100%;height:100%;display:block;aspect-ratio:4/4.2">
+          <defs>
+            <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#20361F"/><stop offset="55%" stop-color="#2E4A28"/><stop offset="100%" stop-color="#16281A"/>
+            </linearGradient>
+          </defs>
+          <rect width="880" height="920" fill="url(#ph)"/>
+          <g stroke="#F2CB4B" stroke-width="2" fill="none" opacity=".38">
+            <circle cx="700" cy="180" r="150"/><circle cx="700" cy="180" r="98" stroke-dasharray="3 12"/>
+            <path d="M700 30A150 150 0 0 1 850 180"/><path d="M700 180 700 30"/><path d="M700 180 806 74"/>
+          </g>
+          <g fill="none" stroke="#EDF2E2" stroke-width="3" opacity=".55" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="440" cy="392" r="104"/>
+            <path d="M262 700c0-99 80-179 178-179s178 80 178 179"/>
+          </g>
+          <text x="440" y="790" text-anchor="middle" fill="#F2CB4B" font-family="Cairo,sans-serif" font-size="27" font-weight="600">صورة توضيحية</text>
+          <text x="440" y="828" text-anchor="middle" fill="#B9C9A9" font-family="Cairo,sans-serif" font-size="19">تُستبدل بصورة الطبيب من العيادة</text>
+        </svg>
         <div class="tag">
           <b>د. هاشم حازم أحمد</b>
           <span data-ar="أخصائي الباطنية والتغذية العلاجية" data-en="Internal Medicine &amp; Therapeutic Nutrition">أخصائي الباطنية والتغذية العلاجية</span>
         </div>
       </div>
+      <p style="font-size:12px;color:var(--muted);margin:10px 4px 0">هذه الصورة توضيحية وليست صورة الطبيب؛ تُستبدل بصورة رسمية من العيادة.</p>
       <div class="doc-body reveal">
         <span class="eyebrow" data-ar="عن الطبيب" data-en="The doctor">عن الطبيب</span>
         <h2 class="display" data-ar="د. هاشم حازم أحمد" data-en="Dr. Hashim Hazim Ahmed">د. هاشم حازم أحمد</h2>
@@ -354,6 +397,6 @@
   </div>
 </div>
 
-<script src="4-app.js" defer></script>
+<script src="app.js" defer></script>
 </body>
 </html>
